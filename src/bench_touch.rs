@@ -1,1 +1,1 @@
-pub const BENCH_TOUCH: &str = "2026-12-23-gh32-fly-rust-r3-063514";
+pub const BENCH_TOUCH: &str = "2026-12-23-gh32-railway-rust-r2-063556";
